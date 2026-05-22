@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anisa Rahma</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#020817;
+      color:white;
+    }
+
+    header{
+      width:100%;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      background:#020817;
+      z-index:1000;
+      border-bottom:1px solid rgba(255,255,255,0.08);
+    }
+
+    .logo{
+      font-size:32px;
+      font-weight:800;
+      line-height:1.2;
+      background:linear-gradient(to right,#ec4899,#8b5cf6);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      font-size:18px;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#c084fc;
+    }
+
+    section{
+      padding:80px 8%;
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:70px;
+      font-weight:800;
+      line-height:1.1;
+      margin-bottom:30px;
+    }
+
+    .gradient{
+      background:linear-gradient(to right,#ec4899,#8b5cf6);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .hero p{
+      max-width:800px;
+      font-size:28px;
+      line-height:1.8;
+      color:#d1d5db;
+    }
+
+    .btn{
+      margin-top:40px;
+      display:inline-block;
+      padding:18px 45px;
+      background:#9333ea;
+      border-radius:50px;
+      color:white;
+      text-decoration:none;
+      font-size:22px;
+      font-weight:600;
+      box-shadow:0 0 25px rgba(147,51,234,0.7);
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-5px);
+      background:#a855f7;
+    }
+
+    .about{
+      background:#0b1020;
+      border-top:1px solid rgba(255,255,255,0.05);
+    }
+
+    .section-title{
+      font-size:60px;
+      font-weight:800;
+      margin-bottom:30px;
+      position:relative;
+      padding-left:20px;
+    }
+
+    .section-title::before{
+      content:'';
+      position:absolute;
+      left:0;
+      top:10px;
+      width:8px;
+      height:90%;
+      border-radius:10px;
+      background:#ec4899;
+    }
+
+    .about p{
+      font-size:30px;
+      line-height:2;
+      color:#d1d5db;
+      margin-bottom:30px;
+    }
+
+    .highlight{
+      color:#c084fc;
+      font-weight:700;
+    }
+
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:25px;
+      margin-top:50px;
+    }
+
+    .skill{
+      padding:22px 45px;
+      border-radius:30px;
+      background:#111827;
+      border:1px solid rgba(255,255,255,0.08);
+      font-size:28px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .skill:hover{
+      transform:scale(1.05);
+      border-color:#c084fc;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      font-size:18px;
+      color:#9ca3af;
+      border-top:1px solid rgba(255,255,255,0.05);
+    }
+
+    @media(max-width:768px){
+
+      .logo{
+        font-size:24px;
+      }
+
+      nav a{
+        margin-left:15px;
+        font-size:16px;
+      }
+
+      .hero h1{
+        font-size:48px;
+      }
+
+      .hero p{
+        font-size:20px;
+      }
+
+      .section-title{
+        font-size:42px;
+      }
+
+      .about p{
+        font-size:22px;
+      }
+
+      .skill{
+        font-size:20px;
+        padding:18px 30px;
+      }
+
+      .btn{
+        font-size:18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      Anisa<br>Rahma
+    </div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>
+      Hai, Saya <br>
+      <span class="gradient">Anisa</span><br>
+      <span class="gradient">Rahma</span>
+    </h1>
+
+    <p>
+      Siswi yang suka belajar desain digital,
+      editing video, dan membuat website modern.
+    </p>
+
+    <a href="#about" class="btn">Lihat Selengkapnya</a>
+  </section>
+
+  <section class="about" id="about">
+
+    <h2 class="section-title">
+      Tentang Saya
+    </h2>
+
+    <p>
+      Sedikit cerita tentang diri saya dan hal yang sedang saya tekuni.
+    </p>
+
+    <p>
+      Halo! Saya <span class="highlight">Anisa Rahma</span>,
+      seorang siswi yang tertarik dengan dunia kreatif dan teknologi.
+    </p>
+
+    <p>
+      Saat ini saya sedang belajar desain UI/UX,
+      editing video, HTML CSS, dan pembuatan konten digital.
+    </p>
+
+    <p>
+      Saya senang mencoba hal baru dan ingin terus
+      mengembangkan kemampuan di bidang multimedia dan web development.
+    </p>
+
+    <div class="skills">
+      <div class="skill">UI/UX Design</div>
+      <div class="skill">Video Editing</div>
+      <div class="skill">HTML & CSS</div>
+      <div class="skill">Content Creator</div>
+      <div class="skill">Digital Art</div>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Anisa Rahma
+  </footer>
+
+</body>
+      </html>
